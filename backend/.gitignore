@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+
+# Firebase credentials
+serviceAccount.json
+
+# VSCode settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.so
+*.dll
+*.dylib
+
+# Log files
+*.log
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# mypy
+.mypy_cache/
+
+# pytest
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Ignore all cache files
+**/__pycache__/
+**/*.py[cod]
+models/codellama-7b-instruct.Q4_K_M.gguf
